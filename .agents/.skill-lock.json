@@ -214,14 +214,14 @@
       "updatedAt": "2026-12-15T03:40:54.088Z"
     },
     "wayfinder": {
-      "commit": "665a2d04a818b88e57e5f535f958794134857c25",
+      "commit": "349eb107553f051004ac8fb48323ba4e0e804193",
       "installedAt": "2026-08-17T06:32:06.547Z",
-      "skillFolderHash": "1ff04a2f61432554ac7cac676c0b01e682474dd6",
+      "skillFolderHash": "d1a09107256c675ba10ad0947ca14f348e68accd",
       "skillPath": "skills/engineering/wayfinder/SKILL.md",
       "source": "mattpocock/skills",
       "sourceType": "github",
       "sourceUrl": "https://github.com/mattpocock/skills.git",
-      "updatedAt": "2026-12-15T03:40:53.514Z"
+      "updatedAt": "2026-12-19T04:21:02.210Z"
     }
   },
   "version": 3
